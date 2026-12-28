@@ -6,6 +6,7 @@
   ],
   "unsupported": {},
   "releases": [
+    {"tag":"v26.12.22","prerelease":false,"publishedAt":"2026-12-22T15:39:31Z"},
     {"tag":"v26.11.9","prerelease":false,"publishedAt":"2026-11-09T05:31:16Z"},
     {"tag":"v26.10.31","prerelease":false,"publishedAt":"2026-10-31T13:37:42Z"},
     {"tag":"v26.10.21","prerelease":false,"publishedAt":"2026-10-21T12:07:11Z"},
